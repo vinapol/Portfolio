@@ -3,12 +3,13 @@ import { asset } from "@/lib/asset";
 export const profile = {
   firstName: "Moïse",
   lastName: "Techer",
-  role: "Développeur frontend",
+  role: "Développeur React & intégrateur IA",
   location: "Paris, Île-de-France",
-  stackHighlights: ["JavaScript", "React", "HTML", "CSS"],
-  headline: "Façonner des interfaces nettes, accessibles et maintenables.",
+  stackHighlights: ["React", "TypeScript", "Python", "RAG", "LLM locaux"],
+  headline:
+    "Des applications web React, avec des assistants IA qui citent leurs sources.",
   summary:
-    "Développeur frontend formé à l'intégration web. Je relie exigence produit, qualité de code et rigueur de livraison — du cadrage jusqu'à la mise en production.",
+    "Développeur freelance à Paris. Je construis des applications React et TypeScript, et j'y ajoute des chatbots RAG, des agents IA et des LLM locaux.",
   philosophyQuote:
     "La clarté d'un système ne provient pas de l'accumulation d'éléments décoratifs, mais de l'élimination rigoureuse de toute friction inutile.",
   philosophyBody: [

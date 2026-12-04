@@ -3,9 +3,9 @@ import { createContext, useContext, useEffect, useMemo, useState } from "react";
 const copy = {
   fr: {
     meta: {
-      title: "Moïse Techer — Développeur frontend",
+      title: "Moïse Techer — Développeur React & intégrateur IA",
       description:
-        "Portfolio de Moïse Techer, développeur frontend à Paris. Interfaces React accessibles, performantes et soignées.",
+        "Portfolio de Moïse Techer, développeur React & intégrateur IA à Paris. Applications React et TypeScript, chatbots RAG, agents IA et LLM locaux.",
     },
     langLabel: "Langue",
     skip: "Aller au contenu",
@@ -18,11 +18,13 @@ const copy = {
       { id: "philosophie", href: "#philosophie", label: "Philosophie" },
       { id: "parcours", href: "#parcours", label: "Parcours" },
     ],
-    role: "Développeur frontend",
+    role: "Développeur React & intégrateur IA",
     location: "Paris, Île-de-France",
-    headline: "Façonner des interfaces nettes, accessibles et maintenables.",
+    headline:
+      "Des applications web React, avec des assistants IA qui citent leurs sources.",
     summary:
-      "Développeur frontend formé à l'intégration web. Je relie exigence produit, qualité de code et rigueur de livraison — du cadrage jusqu'à la mise en production.",
+      "Développeur freelance à Paris. Je construis des applications React et TypeScript, et j'y ajoute des chatbots RAG, des agents IA et des LLM locaux.",
+    heroTags: ["React", "TypeScript", "Python", "RAG", "LLM locaux"],
     portraitAlt: "Portrait de Moïse Techer",
     explore: "Explorer les projets",
     philosophyTitle: "L'amélioration continue appliquée au code",
@@ -44,6 +46,15 @@ const copy = {
     ],
     timelineTitle: "Parcours & évolution",
     timeline: [
+      {
+        id: "2026-wasto",
+        period: "2026",
+        title:
+          "Wast'O — application citoyenne de tri des déchets (déployée pour la CINOR)",
+        organization: "Développeur",
+        description:
+          "Chatbot IA intégré, scanner de code-barres, parcours d'onboarding, maintenance et debug.",
+      },
       {
         id: "2026-portfolio",
         period: "2026",
@@ -147,9 +158,9 @@ const copy = {
       demo: "Démo live",
     },
     contact: {
-      title: "Construisons une interface d'exception ensemble.",
+      title: "Un projet web ou IA ? Parlons-en.",
       intro:
-        "Refonte, design system, accessibilité ou mise en production : écrivez-moi. Le formulaire valide les champs, puis ouvre votre client mail.",
+        "Développement React, chatbot RAG ou agent IA : écrivez-moi. Le formulaire valide les champs, puis ouvre votre client mail.",
       github: "GitHub",
       linkedin: "LinkedIn",
       cv: "Télécharger le CV (PDF)",
@@ -160,7 +171,7 @@ const copy = {
       namePlaceholder: "ex. Agence Studio / Marie Dupont",
       emailPlaceholder: "marie@entreprise.com",
       messagePlaceholder:
-        "Décrivez succinctement les objectifs ou le calendrier envisagé...",
+        "Décrivez le projet React, le chatbot ou l'agent IA, et le calendrier envisagé...",
       nameError: "Indiquez un nom d'au moins 2 caractères.",
       emailError: "Indiquez une adresse email valide.",
       messageError: "Le message doit contenir au moins 20 caractères.",
@@ -175,9 +186,9 @@ const copy = {
   },
   en: {
     meta: {
-      title: "Moïse Techer — Frontend developer",
+      title: "Moïse Techer — React developer & AI integrator",
       description:
-        "Portfolio of Moïse Techer, frontend developer in Paris. Accessible, fast and carefully crafted React interfaces.",
+        "Portfolio of Moïse Techer, React developer and AI integrator in Paris. React and TypeScript apps, RAG chatbots, AI agents and local LLMs.",
     },
     langLabel: "Language",
     skip: "Skip to content",
@@ -190,11 +201,13 @@ const copy = {
       { id: "philosophie", href: "#philosophie", label: "Philosophy" },
       { id: "parcours", href: "#parcours", label: "Path" },
     ],
-    role: "Frontend developer",
+    role: "React developer & AI integrator",
     location: "Paris, France",
-    headline: "Shaping interfaces that are clear, accessible and maintainable.",
+    headline:
+      "React web apps, with AI assistants that cite their sources.",
     summary:
-      "Frontend developer trained in web integration. I connect product standards, code quality and delivery discipline — from scoping through to production.",
+      "Freelance developer in Paris. I build React and TypeScript applications, and add RAG chatbots, AI agents and local LLMs.",
+    heroTags: ["React", "TypeScript", "Python", "RAG", "Local LLMs"],
     portraitAlt: "Portrait of Moïse Techer",
     explore: "Explore the projects",
     philosophyTitle: "Continuous improvement, applied to code",
@@ -216,6 +229,14 @@ const copy = {
     ],
     timelineTitle: "Path & evolution",
     timeline: [
+      {
+        id: "2026-wasto",
+        period: "2026",
+        title: "Wast'O — citizen waste-sorting app (deployed for CINOR)",
+        organization: "Developer",
+        description:
+          "Integrated AI chatbot, barcode scanner, onboarding flow, maintenance and debugging.",
+      },
       {
         id: "2026-portfolio",
         period: "2026",
@@ -318,9 +339,9 @@ const copy = {
       demo: "Live demo",
     },
     contact: {
-      title: "Let's build an exceptional interface together.",
+      title: "A web or AI project? Let's talk.",
       intro:
-        "Redesign, design system, accessibility or production release: write to me. The form checks the fields, then opens your mail client.",
+        "React development, a RAG chatbot or an AI agent: write to me. The form checks the fields, then opens your mail client.",
       github: "GitHub",
       linkedin: "LinkedIn",
       cv: "Download the CV (PDF)",
@@ -330,7 +351,8 @@ const copy = {
       message: "Project or need",
       namePlaceholder: "e.g. Studio Agency / Marie Dupont",
       emailPlaceholder: "marie@company.com",
-      messagePlaceholder: "Briefly describe the goals or the expected timeline...",
+      messagePlaceholder:
+        "Describe the React app, chatbot or AI agent, and the expected timeline...",
       nameError: "Enter a name of at least 2 characters.",
       emailError: "Enter a valid email address.",
       messageError: "The message must contain at least 20 characters.",
@@ -364,8 +386,16 @@ export function LanguageProvider({ children }) {
   useEffect(() => {
     document.documentElement.lang = lang;
     document.title = t.meta.title;
-    const description = document.querySelector('meta[name="description"]');
-    if (description) description.setAttribute("content", t.meta.description);
+    const setMeta = (selector, content) => {
+      const node = document.querySelector(selector);
+      if (node) node.setAttribute("content", content);
+    };
+    setMeta('meta[name="description"]', t.meta.description);
+    setMeta('meta[property="og:title"]', t.meta.title);
+    setMeta('meta[property="og:description"]', t.meta.description);
+    setMeta('meta[name="twitter:title"]', t.meta.title);
+    setMeta('meta[name="twitter:description"]', t.meta.description);
+    setMeta('meta[property="og:locale"]', lang === "en" ? "en_US" : "fr_FR");
     try {
       localStorage.setItem("portfolio-lang", lang);
     } catch {

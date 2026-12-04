@@ -15,7 +15,12 @@ export async function fetchGithubRepos(username) {
   return repos;
 }
 
-const hiddenRepos = new Set(["portfolio", "site-offre", "site offre"]);
+const hiddenRepos = new Set([
+  "portfolio",
+  "site-offre",
+  "site offre",
+  "vinapol",
+]);
 
 function visibleRepos(repos) {
   return repos.filter((repo) => !repo.fork && !isHiddenRepo(repo.name));

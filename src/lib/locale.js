@@ -1,4 +1,5 @@
 const TEXT_KEYS = [
+  "title",
   "tag",
   "tagline",
   "stack",

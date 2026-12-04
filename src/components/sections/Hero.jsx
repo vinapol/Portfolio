@@ -28,7 +28,7 @@ export function Hero() {
                 <span>{region}</span>
               </p>
               <ul className="hero__tech">
-                {profile.stackHighlights.map((tech) => (
+                {t.heroTags.map((tech) => (
                   <li key={tech}>
                     <Chip>{tech}</Chip>
                   </li>

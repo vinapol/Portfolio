@@ -1,5 +1,15 @@
 export const timeline = [
   {
+    id: "2026-wasto",
+    period: "2026",
+    title:
+      "Wast'O — application citoyenne de tri des déchets (déployée pour la CINOR)",
+    organization: "Développeur",
+    description:
+      "Chatbot IA intégré, scanner de code-barres, parcours d'onboarding, maintenance et debug.",
+    kind: "pro",
+  },
+  {
     id: "2026-portfolio",
     period: "2026",
     title: "Portfolio personnel",
