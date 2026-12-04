@@ -181,143 +181,6 @@ export const projectDetails = {
     tests: "Manuels",
     snippet: "dispatch(loginUser({ email, password }));",
   },
-  "Nina-Carducci-Portfolio": {
-    title: "Nina Carducci",
-    tag: "SEO & performance",
-    tagline:
-      "Audit SEO, Lighthouse et accessibilité d'un portfolio photographique.",
-    category: "formation",
-    schematic: "chart",
-    stack: ["HTML", "CSS", "JavaScript", "Lighthouse"],
-    context:
-      "Le site d'une photographe souffrait de performances faibles et de défauts d'accessibilité.",
-    objectives: [
-      "Auditer Lighthouse, SEO et a11y",
-      "Optimiser images et balisage",
-      "Corriger contrastes et clavier",
-    ],
-    skills: ["Audit de performance", "SEO technique", "Accessibilité"],
-    results: ["Scores Lighthouse améliorés", "Rapport d'audit actionnable"],
-    nextSteps: ["Lighthouse CI", "Schema Photograph"],
-    architecture: "HTML sémantique",
-    perf: "LCP optimisé",
-    tests: "Lighthouse",
-    snippet: '<meta name="description" content="Photographe à Bordeaux">',
-  },
-  Sophie_Bluel_portfolio: {
-    title: "Sophie Bluel",
-    tag: "Galerie & back-office",
-    tagline:
-      "Portfolio d'architecte : galerie filtrable, authentification et CRUD API.",
-    category: "formation",
-    schematic: "bars",
-    stack: ["JavaScript", "REST API", "JWT"],
-    context:
-      "Le portfolio d'une architecte devait passer d'une vitrine statique à une galerie dynamique.",
-    objectives: [
-      "Afficher les travaux depuis l'API",
-      "Filtrer par catégorie",
-      "Permettre l'ajout et la suppression",
-    ],
-    skills: ["DOM et fetch", "Authentification", "Modales"],
-    results: ["Galerie dynamique", "Back-office opérationnel"],
-    nextSteps: ["Validation MIME stricte", "Module API testable"],
-    architecture: "Vanilla JS · REST",
-    perf: "Fetch ciblé",
-    tests: "Manuels",
-    snippet: "const works = await fetch('/api/works').then((r) => r.json());",
-  },
-  "Debuggez-une-application-en-React-Js": {
-    title: "724events",
-    tag: "Debug & tests",
-    tagline:
-      "Stabilisation d'une SPA React événementielle et remise à vert des tests.",
-    category: "formation",
-    schematic: "buffer",
-    stack: ["React", "Jest", "Testing Library"],
-    context:
-      "Une SPA événementielle livrée avec des régressions : carrousel, formulaires et tests cassés.",
-    objectives: [
-      "Reproduire et isoler chaque bug",
-      "Corriger le state",
-      "Réparer la suite de tests",
-    ],
-    skills: ["Debugging React", "Tests unitaires"],
-    results: ["Parcours utilisateur rétabli", "Suite de tests verte"],
-    nextSteps: ["Tests carrousel", "Typage progressif"],
-    architecture: "React existant",
-    perf: "N/A",
-    tests: "Jest",
-    snippet:
-      "expect(screen.getByRole('button', { name: /envoyer/i })).toBeEnabled();",
-  },
-  Booki: {
-    title: "Booki",
-    tag: "Intégration HTML/CSS",
-    tagline:
-      "Page d'accueil d'une agence de voyage : intégration fidèle, responsive desktop / tablette / mobile.",
-    category: "formation",
-    schematic: "bars",
-    stack: ["HTML", "CSS", "Responsive"],
-    context:
-      "Premier livrable d'intégration : recréer la maquette Booki en HTML et CSS, sans framework.",
-    objectives: [
-      "Respecter la maquette pixel-proche",
-      "Structurer un HTML sémantique",
-      "Adapter la grille aux trois breakpoints",
-    ],
-    skills: ["Intégration", "Flexbox", "Responsive"],
-    results: ["Page d'accueil livrée", "Version mobile opérationnelle"],
-    nextSteps: ["Accessibilité des formulaires de recherche"],
-    architecture: "HTML / CSS",
-    perf: "Statique",
-    tests: "Recette visuelle",
-  },
-  ohmyfood_: {
-    title: "Ohmyfood",
-    tag: "Animations CSS",
-    tagline:
-      "Menu de restaurants gastronomiques avec animations CSS et mobile-first.",
-    category: "formation",
-    schematic: "nodes",
-    stack: ["HTML", "Sass", "Animations CSS"],
-    context:
-      "Ohmyfood voulait une interface mobile-first capable de mettre en scène la composition d'un menu.",
-    objectives: [
-      "Intégrer les maquettes mobile-first",
-      "Animer les menus en CSS pur",
-      "Structurer les styles avec Sass",
-    ],
-    skills: ["Sass", "Animations", "Mobile-first"],
-    results: ["Parcours restaurants animé", "Chargement et likes en CSS"],
-    nextSteps: ["Réduire le motion pour prefers-reduced-motion"],
-    architecture: "Sass · BEM",
-    perf: "CSS only",
-    tests: "Recette visuelle",
-  },
-  "Print-it": {
-    title: "Print It",
-    tag: "Carrousel JavaScript",
-    tagline:
-      "Site d'une imprimerie enrichi d'un carrousel interactif en JavaScript vanilla.",
-    category: "formation",
-    schematic: "chart",
-    stack: ["HTML", "CSS", "JavaScript"],
-    context:
-      "Print It avait une vitrine statique. Il fallait y ajouter un diaporama contrôlable au clavier et à la souris.",
-    objectives: [
-      "Créer un carrousel infini",
-      "Gérer les dots et les flèches",
-      "Rester en JavaScript vanilla",
-    ],
-    skills: ["DOM", "Événements", "État UI"],
-    results: ["Carrousel livré", "Navigation clavier possible"],
-    nextSteps: ["Pause au survol", "aria-live pour le slide actif"],
-    architecture: "JS vanilla",
-    perf: "Léger",
-    tests: "Manuels",
-    snippet: "slides[current].classList.add('active');",
-  },
   "Simulateur-Physique-Vaisseau": {
     title: "Simulateur DSTV-80",
     tag: "Simulation 3D",
@@ -372,72 +235,6 @@ export const projectDetails = {
     perf: "60 FPS",
     tests: "Curriculum SAC",
   },
-  HominidAi: {
-    title: "HominidAi",
-    tag: "IA & paléoanthropologie",
-    tagline:
-      "Réseau de neurones pour assister la classification morphométrique d'homininés.",
-    category: "personnel",
-    schematic: "buffer",
-    stack: ["Python", "Scikit-learn", "NumPy"],
-    context:
-      "La classification de traits morphologiques subtils (prognathisme, capacité crânienne) reste difficile à objectiver.",
-    objectives: [
-      "Aider la classification d'un fossile nouvellement décrit",
-      "Normaliser un jeu morphométrique",
-      "Signaler les incohérences chronologiques",
-    ],
-    skills: ["ML tabulaire", "Feature engineering", "Aide à la décision"],
-    results: [
-      "Précision ~95 % sur les grands taxons",
-      "Alertes si un profil sapiens est daté trop ancien",
-      "Prototype expérimental, pas un identificateur d'espèces nouvelles",
-    ],
-    nextSteps: ["Passage aux volumes 3D / CNN", "Élargir le jeu ostéologique"],
-    architecture: "MLP · scikit-learn",
-    perf: "Tabulaire",
-    tests: "Validation croisée",
-  },
-  MyAI: {
-    title: "MyAI",
-    tag: "Assistant personnel",
-    tagline: "Expérimentation d'assistant local en Python.",
-    category: "personnel",
-    schematic: "buffer",
-    stack: ["Python"],
-    context:
-      "Atelier personnel autour d'un assistant capable de rester utile sans dépendre d'un SaaS distant.",
-    objectives: [
-      "Explorer une architecture locale",
-      "Itérer sur un usage réel",
-    ],
-    skills: ["Python", "Product thinking"],
-    results: ["Dépôt public, itérations en cours"],
-    nextSteps: ["Documenter l'architecture", "Interface web"],
-    architecture: "Python",
-    perf: "Local",
-    tests: "Atelier",
-  },
-  "MUD-test": {
-    title: "MUD",
-    tag: "Prototype Go",
-    tagline: "Prototype de monde textuel (MUD) écrit en Go.",
-    category: "personnel",
-    schematic: "nodes",
-    stack: ["Go"],
-    context:
-      "Exploration d'un serveur de jeu textuel : salles, commandes, boucle réseau.",
-    objectives: [
-      "Poser une boucle serveur en Go",
-      "Modéliser un espace textuel",
-    ],
-    skills: ["Go", "Réseau", "Prototype"],
-    results: ["Socle expérimental public"],
-    nextSteps: ["Commandes joueur", "Persistance"],
-    architecture: "Go",
-    perf: "Serveur",
-    tests: "Atelier",
-  },
 };
 export function detailsToProject(repoName, details, githubUrl, year) {
   const locales = splitLocale(details, projectEnglish[repoName]);
@@ -469,38 +266,21 @@ export function detailsToProject(repoName, details, githubUrl, year) {
     },
   };
 }
-const featuredIds = [
+export const projectOrder = [
   "wasto",
   "S.I.N.D.I.A",
   "01-rag-knowledge-bot",
   "chatbot-architectures-showcase",
   "Booster-Simulator",
+  "kasa-project",
+  "ArgentBank",
+  "Simulateur-Physique-Vaisseau",
 ];
-const formationIds = [
-  "Booki",
-  "ohmyfood_",
-  "Print-it",
-  "Sophie_Bluel_portfolio",
-  "Nina-Carducci-Portfolio",
-];
-function projectRank(project, featured, formation) {
-  if (featured.has(project.id)) return featured.get(project.id);
-  if (project.category !== "formation") return 100;
-  if (formation.has(project.id)) return 200 + formation.get(project.id);
-  return 400;
-}
 export function sortProjects(projects) {
-  const featured = new Map(featuredIds.map((id, index) => [id, index]));
-  const formation = new Map(formationIds.map((id, index) => [id, index]));
+  const rank = new Map(projectOrder.map((id, index) => [id, index]));
   return projects
-    .map((project, index) => ({ project, index }))
-    .sort((a, b) => {
-      const delta =
-        projectRank(a.project, featured, formation) -
-        projectRank(b.project, featured, formation);
-      return delta || a.index - b.index;
-    })
-    .map((entry) => entry.project);
+    .filter((project) => rank.has(project.id))
+    .sort((a, b) => rank.get(a.id) - rank.get(b.id));
 }
 const schematics = ["bars", "nodes", "chart", "buffer"];
 export function fallbackProject(
