@@ -103,6 +103,11 @@
     outline: none;
     transition: border-color 0.15s ease, box-shadow 0.15s ease;
 
+    &::placeholder {
+      color: $color-muted;
+      opacity: 1;
+    }
+
     &:focus {
       border-color: $color-accent;
       box-shadow: 0 0 0 1px $color-accent;

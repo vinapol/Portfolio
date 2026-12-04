@@ -75,7 +75,7 @@
 
   &:hover {
     transform: translateY(-3px);
-    border-color: oklch(75% 0.015 260);
+    border-color: $color-accent;
     box-shadow: $shadow-card;
 
     .project-card__cover-img {
@@ -208,8 +208,8 @@
     position: absolute;
     inset: 0;
     background-image:
-      linear-gradient(to right, oklch(90% 0.006 85 / 0.4) 1px, transparent 1px),
-      linear-gradient(to bottom, oklch(90% 0.006 85 / 0.4) 1px, transparent 1px);
+      linear-gradient(to right, rgba(255, 1, 226, 0.14) 1px, transparent 1px),
+      linear-gradient(to bottom, rgba(255, 1, 226, 0.14) 1px, transparent 1px);
     background-size: 16px 16px;
   }
 

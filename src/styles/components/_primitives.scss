@@ -42,7 +42,7 @@
   &--primary {
     border-color: $color-accent;
     background: $color-accent;
-    color: $color-white;
+    color: $color-on-accent;
     box-shadow: $shadow-btn;
 
     &:hover {
@@ -106,13 +106,13 @@
 
 .chip {
   display: inline-block;
-  border: 1px solid $color-border;
+  border: 1px solid rgba(255, 1, 226, 0.55);
   border-radius: $radius-sm;
-  background: $color-subtle;
+  background: $color-accent-light;
   padding: 0.125rem 0.5rem;
   font-family: $font-mono;
   font-size: 0.72rem;
-  color: $color-ink-subtle;
+  color: $color-ink;
 }
 
 .section-header {
@@ -204,9 +204,9 @@
     }
 
     &.is-active {
-      border-color: $color-ink;
-      background: $color-ink;
-      color: $color-surface;
+      border-color: $color-accent;
+      background: $color-accent;
+      color: $color-on-accent;
     }
   }
 }

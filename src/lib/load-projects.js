@@ -3,11 +3,12 @@ import {
   fallbackProject,
   fallbackProjects,
   projectDetails,
+  sortProjects,
 } from "@/data/projects";
 import { fetchGithubRepos } from "@/lib/github";
 export async function loadGithubProjects(username) {
   const repos = await fetchGithubRepos(username);
-  return repos.map((repo) => {
+  const fromGithub = repos.map((repo) => {
     const year = new Date(repo.pushed_at || repo.created_at)
       .getFullYear()
       .toString();
@@ -28,5 +29,10 @@ export async function loadGithubProjects(username) {
       year,
     );
   });
+  const seen = new Set(fromGithub.map((project) => project.id));
+  const locals = fallbackProjects.filter(
+    (project) => projectDetails[project.id]?.local && !seen.has(project.id),
+  );
+  return sortProjects([...locals, ...fromGithub]);
 }
 export { fallbackProjects };
