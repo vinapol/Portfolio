@@ -1,3 +1,9 @@
+import { projectOrder } from "@/data/projects";
+
+const allowedIndex = new Map(
+  projectOrder.map((name, index) => [name.toLowerCase(), index]),
+);
+
 export async function fetchGithubRepos(username) {
   const cacheKey = `github-repos:${username}`;
   const cached = readCache(cacheKey);
@@ -15,20 +21,14 @@ export async function fetchGithubRepos(username) {
   return repos;
 }
 
-const hiddenRepos = new Set([
-  "portfolio",
-  "site-offre",
-  "site offre",
-  "vinapol",
-]);
-
 function visibleRepos(repos) {
-  return repos.filter((repo) => !repo.fork && !isHiddenRepo(repo.name));
-}
-
-function isHiddenRepo(name) {
-  const normalized = name.toLowerCase().replaceAll("_", " ").replaceAll("-", " ");
-  return hiddenRepos.has(name.toLowerCase()) || hiddenRepos.has(normalized);
+  return repos
+    .filter((repo) => !repo.fork && allowedIndex.has(repo.name.toLowerCase()))
+    .sort(
+      (a, b) =>
+        allowedIndex.get(a.name.toLowerCase()) -
+        allowedIndex.get(b.name.toLowerCase()),
+    );
 }
 const TTL_MS = 30 * 60 * 1000;
 function readCache(key) {
